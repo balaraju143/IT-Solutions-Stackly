@@ -2,6 +2,7 @@ body {
   margin: 0;
   font-family: arial;
    background: #f3f4f6;
+   overflow-x: hidden;
   
 }
 
@@ -9,9 +10,11 @@ body {
 header {
   display: flex;
   justify-content: space-between;
+  align-items: center;
   padding: 15px;
   background: white;
   color: black;
+  position: relative;
 }
 
 .logo img {
@@ -129,6 +132,8 @@ nav a {
 
   nav.active {
     display: flex;
+     padding: 12px;
+    border-bottom: 1px solid #333;
   }
 
 
@@ -139,9 +144,8 @@ nav a {
   }
 
   .menu-toggle {
-   display:block;
-   font-size:24px;
-   cursor: pointer;
+   display:block !important;
+   background: #000;
   }
 }
 
@@ -326,6 +330,8 @@ nav a.active {
   display: none;
   font-size: 26px;
   cursor: pointer;
+  color: #000;
+  z-index: 1001;
   
 }
 
